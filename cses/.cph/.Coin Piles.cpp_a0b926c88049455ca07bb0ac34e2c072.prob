@@ -1,0 +1,1 @@
+{"name":"Local: Coin Piles","url":"c:\\Code\\Study\\C++\\cses\\Coin Piles.cpp","tests":[{"id":1747426166797,"input":"3\n2 1\n2 2\n3 3\n","output":""},{"id":1747426469764,"input":"","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Code\\Study\\C++\\cses\\Coin Piles.cpp","group":"local","local":true}

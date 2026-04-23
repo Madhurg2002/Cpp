@@ -1,0 +1,218 @@
+% madhur bhadwa
+\documentclass[500pt, a4paper]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+\def\spaceVerical{5pt}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\definecolor{grey}{gray}{0}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.45in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{rm}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeItemWithoutTitle}[1]{
+  \item\small{
+    {\vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------------------------
+%%%%%%  CV STARTS HERE  %%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{{\LARGE Madhur Gupta}}\\\\
+  \color{NavyBlue}
+  \href{https://github.com/madhurg2002}{Github:  ~~~~~~~~~~~github.com/madhurg2002}&\color{NavyBlue}\href{https://www.linkedin.com/in/madhurg2002/}{Linkedin: ~~linkedin.com/in/madhurg2002/}
+  \\
+    \color{NavyBlue} 
+  \href{mailto:madhurg2002@gmail.com}{Email:~~~~~~~~~~~~~ madhurg2002@gmail.com}&\color{NavyBlue}\href{https://www.leetcode.com/madhurg2002/}{Leetcode: ~~~~~leetcode.com/madhurg2002/}
+  \\
+  
+  {Contact number:~~~~~~~~~~ +91 90344 53365}
+  \\
+\end{tabular*}
+\vspace{\spaceVerical}
+
+
+%-----------EDUCATION-----------------
+\section{~~Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Information Technology, Kota}{}
+      {Bachelor of Technology - Electronics and Communication;   }{Dec 2020 - June 2024}
+      {\scriptsize \textit{ \footnotesize{\newline{}\textbf{Courses:}  Data Structures and Algorithms, Object-oriented programming, Operating Systems, DBMS, Computer Networks, C and C++, Web Development, Python, Computer Architecture and Organization, Engineering Mathematics}}}
+    \resumeSubHeadingListEnd
+\vspace{\spaceVerical}
+    
+%------------Experience----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubItem{Research Software Developer Intern}{YogLabs}{~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Feb 2024 - July 2024}
+
+    \color{grey}{Displaying AQI data}
+    \vspace{-5pt}    
+    \begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \setlength{\parskip}{0pt}
+    \setlength{\parsep}{0pt}
+    \item{Tech stack PostGIS, Node, Express, React and Kepler}
+    \item{Architecting and developing a complete web application for displaying and updating AQI data and displaying the data on a map }
+    \item{Working with PostGIS, which is a geospatial extension on top of PostgreSQL}
+    \end{itemize}
+    
+  \resumeSubHeadingListEnd
+  
+  \resumeSubHeadingListStart
+    \resumeSubItem{Full Stack Intern}{Professos}{~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Jun 2023 - Aug 2023}
+
+
+    \color{grey}{Tailored for Chartered Accountants, connecting students to fitting job roles, and aiding companies in seamless, ideal candidate selections}
+    \vspace{-5pt}    
+    \begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \setlength{\parskip}{0pt}
+    \setlength{\parsep}{0pt}
+    \item{Proficient in MERN stack, delivering robust web applications}
+    \item{Led UI overhaul for improved aesthetics and usability}
+    \item{Transitioned front-end from Material UI to Tailwind CSS, enhancing performance and design}
+    \item{Created user-friendly admin interface using UI Bakery's low-code platform}
+    \end{itemize}
+    
+  \resumeSubHeadingListEnd
+  \resumeSubHeadingListStart
+    \resumeSubItem{Gurugram Police Cybersecurity Summer Intern}{GPCSSI'21}{~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Jun 2021 - Jul 2021}
+    \begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \setlength{\parskip}{0pt}
+    \setlength{\parsep}{0pt}
+    \item{Did Case Studies of various real-life \textbf{cybersecurity} threats and extensive reports on them.}
+    \item{Attended sessions by Industry experts and discussed Penetration Testing, OSINT, Blockchain, Digital Forensics, Frauds like phishing and smishing, Ransomware,  and much more.}
+    \end{itemize}
+    
+  \resumeSubHeadingListEnd
+\vspace{\spaceVerical}
+  
+%-----------PROJECTS-----------------
+\section{Personal Projects}
+	
+\vspace{2pt}
+
+\resumeSubItem{Visualizer}
+
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\parsep}{0pt}
+\item {Developed a React-based algorithm visualizer featuring Concurrent Dijkstra, BFS, and DFS pathfinding algorithms with interactive blockage placement capability}
+\item{Enriched the platform by seamlessly integrating a Conway's Game of Life simulation for added versatility}
+\item{In the pipeline: Expanding the visualizer's capabilities by incorporating Sudoku, cellular automata, and sorting algorithms}
+\end{itemize}
+
+\resumeSubItem{E-commerce site}
+
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\parsep}{0pt}
+\item{Attained comprehensive proficiency in the MERN stack through hands-on application while constructing a global e-commerce platform}
+\item{Acquired adeptness in token-based login verification as part of MERN stack practice sessions}
+\item{Successfully integrated APIs to retrieve data, showcasing practical API usage within the context of a global e-commerce platform}
+\end{itemize}
+\vspace{\spaceVerical}
+
+%------------Skills Summary----------------
+\section{Technical Skills}
+    \vspace{1mm}
+	\resumeSubHeadingListStart
+    \resumeSubItem{Languages}{C++, C, JavaScript, Python, SQL}
+	\resumeSubItem{Frameworks/Libraries}{ReactJS, NextJS, Express, Node JS,  PostgreSQL, MySQL, MongoDB}
+	\resumeSubItem{Tools}{Git, Linux, Docker, VS code, notion, Postman}
+\resumeSubHeadingListEnd
+\vspace{\spaceVerical}
+
+%------------Achievements----------------
+\section{Achievements}
+    \vspace{1mm}
+  \resumeSubHeadingListStart
+    \resumeSubItem{Gate Qualified Computer Science 2024} 
+    \resumeSubItem{CAT Qualified 2024}
+
+    \vspace{3pt}
+    \resumeSubItem{Codeshastra 8.0}{Developed a full Stack Web Application on MERN Stack with the collaboration of 4 developers, included features like Facial Attendance, Geolocation Tracking}
+    \vspace{3pt}
+    \resumeSubItem{Proficiency in DSA}
+	{Successfully tackled over \textbf{1000} Data Structures and Algorithms (DSA) problems across diverse platforms}
+    \vspace{3pt}
+    \resumeSubItem{Certificate of Recognition}{Completed GPCSSI Internship Certificate of Recognition where performance was rated excellent.}
+    
+  \resumeSubHeadingListEnd\vspace{\spaceVerical}
+%------------Extracurriculars----------------
+
+ % \vspace{-5pt}
+%-----------Awards-----------------
+% \section{Achievements}
+% \begin{description}[font=$\bullet$]
+% \item {Cleared Jee Mains and achieved \textbf{Top 3 percentile} from 1 million+ candidates - Sept, 2020}
+% \vspace{-5pt}
+% \item {Qualified JEE Advanced with \textbf{20k Rank} - October 2020}
+% \vspace{-5pt}
+% \item {Techfest - IITB Finalists for Meshmerize (Line Follower Maze Solver Autonomous Bot) - Devcember-2021}
+% \vspace{-5pt}
+% \item {INAE-SERB Youth Conclave'22, IIT Jodhpur - \textbf{Ideathon} - Pre-finalists}
+% \end{description}
+\end{document}

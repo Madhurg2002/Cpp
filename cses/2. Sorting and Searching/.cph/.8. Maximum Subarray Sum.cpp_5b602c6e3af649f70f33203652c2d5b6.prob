@@ -1,0 +1,1 @@
+{"name":"Local: 8","url":"c:\\Code\\Study\\C++\\cses\\Sorting and Searching\\8. Maximum Subarray Sum.cpp","tests":[{"id":1748851367542,"input":"8\n-1 3 -2 5 3 -5 2 2\n","output":"9"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Code\\Study\\C++\\cses\\Sorting and Searching\\8. Maximum Subarray Sum.cpp","group":"local","local":true}

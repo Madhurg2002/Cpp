@@ -1,0 +1,1 @@
+{"name":"Local: interview2","url":"c:\\Study\\C++\\interview2.cpp","tests":[{"id":1687788560012,"input":"1\n5 10\n5 3 20 16 18 1 10 10 9 8","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Study\\C++\\interview2.cpp","group":"local","local":true}

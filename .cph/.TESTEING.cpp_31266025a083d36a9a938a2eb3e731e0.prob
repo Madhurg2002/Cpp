@@ -1,0 +1,1 @@
+{"name":"Local: TESTEING","url":"c:\\Study\\C++\\TESTEING.cpp","tests":[{"id":1689412646837,"input":"7\n2\n4\nWorld\nAsia\nAfrica\nIndia\nChina\nSouthAfrica\nEgypt\n1 China 9\n1 India 9\n3 Asia 9\n2 India 9","output":"true\ntrue\ntrue\nfalse"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Study\\C++\\TESTEING.cpp","group":"local","local":true}
